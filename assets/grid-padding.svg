@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="370" viewBox="0 0 1000 370" role="img" aria-labelledby="padding-title">
+  <title id="padding-title">Padding inside one grid cell</title>
+  <rect width="1000" height="370" fill="#ffffff"/>
+  <text x="40" y="42" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#172033">Padding inside one grid cell</text>
+  <text x="40" y="68" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#526078">Green slots contain real tokens; gray slots are filled before merging.</text>
+
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <text x="180" y="112" font-size="18" font-weight="700" fill="#166534">4 real tokens</text>
+    <text x="500" y="112" font-size="18" font-weight="700" fill="#92400e">2 real + 2 padded</text>
+    <text x="500" y="215" font-size="18" font-weight="700" fill="#64748b">or</text>
+    <text x="820" y="112" font-size="18" font-weight="700" fill="#9f1239">1 real + 3 padded</text>
+
+    <g stroke-width="2">
+      <rect x="110" y="140" width="64" height="64" rx="7" fill="#bbf7d0" stroke="#15803d"/>
+      <rect x="186" y="140" width="64" height="64" rx="7" fill="#bbf7d0" stroke="#15803d"/>
+      <rect x="110" y="216" width="64" height="64" rx="7" fill="#bbf7d0" stroke="#15803d"/>
+      <rect x="186" y="216" width="64" height="64" rx="7" fill="#bbf7d0" stroke="#15803d"/>
+
+      <rect x="325" y="140" width="64" height="64" rx="7" fill="#bbf7d0" stroke="#15803d"/>
+      <rect x="401" y="140" width="64" height="64" rx="7" fill="#bbf7d0" stroke="#15803d"/>
+      <rect x="325" y="216" width="64" height="64" rx="7" fill="#e5e7eb" stroke="#9ca3af" stroke-dasharray="5 4"/>
+      <rect x="401" y="216" width="64" height="64" rx="7" fill="#e5e7eb" stroke="#9ca3af" stroke-dasharray="5 4"/>
+
+      <rect x="535" y="140" width="64" height="64" rx="7" fill="#bbf7d0" stroke="#15803d"/>
+      <rect x="611" y="140" width="64" height="64" rx="7" fill="#e5e7eb" stroke="#9ca3af" stroke-dasharray="5 4"/>
+      <rect x="535" y="216" width="64" height="64" rx="7" fill="#bbf7d0" stroke="#15803d"/>
+      <rect x="611" y="216" width="64" height="64" rx="7" fill="#e5e7eb" stroke="#9ca3af" stroke-dasharray="5 4"/>
+
+      <rect x="750" y="140" width="64" height="64" rx="7" fill="#bbf7d0" stroke="#15803d"/>
+      <rect x="826" y="140" width="64" height="64" rx="7" fill="#e5e7eb" stroke="#9ca3af" stroke-dasharray="5 4"/>
+      <rect x="750" y="216" width="64" height="64" rx="7" fill="#e5e7eb" stroke="#9ca3af" stroke-dasharray="5 4"/>
+      <rect x="826" y="216" width="64" height="64" rx="7" fill="#e5e7eb" stroke="#9ca3af" stroke-dasharray="5 4"/>
+    </g>
+
+    <g font-size="17" font-weight="700" fill="#166534">
+      <text x="142" y="179">t1</text>
+      <text x="218" y="179">t2</text>
+      <text x="142" y="255">t3</text>
+      <text x="218" y="255">t4</text>
+      <text x="782" y="179">t1</text>
+    </g>
+    <g font-size="16" font-weight="700" fill="#6b7280">
+      <text x="858" y="179">p1</text>
+      <text x="782" y="255">p2</text>
+      <text x="858" y="255">p3</text>
+    </g>
+
+    <g font-size="17" font-weight="700" fill="#166534">
+      <text x="357" y="179">t1</text>
+      <text x="433" y="179">t2</text>
+      <text x="567" y="179">t1</text>
+      <text x="567" y="255">t2</text>
+    </g>
+    <g font-size="16" font-weight="700" fill="#6b7280">
+      <text x="357" y="255">p1</text>
+      <text x="433" y="255">p2</text>
+      <text x="643" y="179">p1</text>
+      <text x="643" y="255">p2</text>
+    </g>
+
+  </g>
+
+  <g font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#526078">
+    <rect x="40" y="337" width="18" height="18" rx="3" fill="#bbf7d0" stroke="#15803d"/>
+    <text x="68" y="352">real token</text>
+    <rect x="190" y="337" width="18" height="18" rx="3" fill="#e5e7eb" stroke="#9ca3af" stroke-dasharray="4 3"/>
+    <text x="218" y="352">padded slot</text>
+  </g>
+</svg>
