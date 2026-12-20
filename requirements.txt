@@ -1,0 +1,9 @@
+torch==2.14.1
+torchvision==0.29.1
+tqdm>=4.67
+pypdfium2>=5.14
+pillow>=12.0
+numpy>=2.5
+tensorboard>=2.21
+pyyaml>=6.0.3
+pytest>=9.0
