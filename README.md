@@ -1,13 +1,13 @@
-# ViTAR (Vision Transformer with Any Resolution)
+# ViTAR: Vision Transformer with Any Resolution
 
 ## General
 
 This repository is a from-scratch implementation for Pre-Training on ImageNet of **ViTAR**
-(*Vision Transformer with Any Resolution*) ([Fan et al., 2024](https://arxiv.org/abs/2403.18361)): a Vision 
-Transformer that accepts images of any resolution by merging tokens adaptively instead of using a fixed token grid. 
-On top of the sizes reported in the paper, this repository adds a tiny variant - bringing the any-resolution idea to 
-resource-constrained environments. Alongside ViTAR, the framework also supports standard **ViTs**, **ResNet** and 
-**ResNeXt**, all sharing the same training, augmentation and checkpointing pipeline.
+(*Vision Transformer with Any Resolution*) ([Fan et al., 2024](https://arxiv.org/abs/2403.18361)): 
+a Vision Transformer that accepts images of any resolution by merging tokens adaptively instead of using a fixed token 
+grid. On top of the sizes reported in the paper, this repository adds a tiny variant - bringing the any-resolution 
+idea to resource-constrained environments. Alongside ViTAR, the framework also supports standard **ViTs**, **ResNet** 
+and **ResNeXt**, all sharing the same training, augmentation and checkpointing pipeline.
 
 ## Features
 

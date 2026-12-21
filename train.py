@@ -519,7 +519,7 @@ def train():
     if args.compile_model:
         if is_vitar:
             # Only the encoder has a fixed shape
-            model.encoder = torch.compile(model.encoder)
+            model.classification_model.encoder = torch.compile(model.classification_model.encoder)
         else:
             model = torch.compile(model)
 

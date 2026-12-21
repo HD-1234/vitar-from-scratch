@@ -131,6 +131,12 @@ class BaseDataset(Dataset):
         if any(value < 0 or value > 30 for value in rand_augment_values):
             raise ValueError(f"'{rand_augment_values}' contains a magnitude outside of 0 to 30.")
 
+        # Report augmentations
+        if augmentation:
+            write_log_message("RandomResizedCrop and RandomHorizontalFlip enabled during training.")
+            if rand_augment_probabilities and len(rand_augment_probabilities) > 1:
+                write_log_message("RandAugment enabled during training.")
+
         # Random augmentations to be used
         random_augment = v2.RandomChoice(
             [v2.Identity()] + [
@@ -153,7 +159,6 @@ class BaseDataset(Dataset):
                         random_augment
                     ]
                 )
-                write_log_message("RandomResizedCrop, RandomHorizontalFlip and RandAugment enabled during training.")
             # Validation or training without augmentation
             else:
                 transformations.extend(
